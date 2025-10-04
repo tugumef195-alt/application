@@ -1,0 +1,222 @@
+/* frontend/src/components/attendance/AttendanceStats.css */
+.attendance-stats {
+  background: var(--card-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.attendance-stats h3 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-color);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.stat-card {
+  background: var(--background-color);
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--border-color);
+}
+
+.stat-card.main-stat {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+}
+
+.stat-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.percentage-circle {
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+
+.percentage-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stat-info h4 {
+  margin: 0 0 var(--spacing-sm) 0;
+  font-size: 1.25rem;
+}
+
+.stat-info p {
+  margin: 0 0 var(--spacing-sm) 0;
+  opacity: 0.9;
+}
+
+.trend {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.trend.positive {
+  color: #10b981;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.stat-details h4 {
+  margin: 0 0 var(--spacing-sm) 0;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.stat-details .value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 0 var(--spacing-sm) 0;
+  color: var(--primary-color);
+}
+
+.status.achieved {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.status.not-achieved {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.streak {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.subject-breakdown {
+  margin-bottom: var(--spacing-xl);
+}
+
+.subject-breakdown h4 {
+  margin-bottom: var(--spacing-md);
+  color: var(--text-color);
+}
+
+.breakdown-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.subject-stat {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--background-color);
+  border-radius: var(--border-radius-md);
+}
+
+.subject-name {
+  flex: 1;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.attendance-bar {
+  flex: 2;
+  height: 8px;
+  background: var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.attendance-bar .progress {
+  height: 100%;
+  background: var(--primary-color);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.percentage {
+  font-weight: 600;
+  color: var(--text-color);
+  min-width: 50px;
+  text-align: right;
+}
+
+.monthly-trend h4 {
+  margin-bottom: var(--spacing-md);
+  color: var(--text-color);
+}
+
+.trend-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-md);
+  height: 200px;
+  padding: var(--spacing-md);
+  background: var(--background-color);
+  border-radius: var(--border-radius-md);
+}
+
+.month-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+}
+
+.month-bar .bar {
+  width: 20px;
+  background: var(--primary-color);
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+  min-height: 10px;
+}
+
+.month-label {
+  margin-top: var(--spacing-sm);
+  font-size: 0.75rem;
+  color: var(--text-color);
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .subject-stat {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .attendance-bar {
+    width: 100%;
+  }
+  
+  .trend-chart {
+    gap: var(--spacing-sm);
+  }
+  
+  .month-bar .bar {
+    width: 15px;
+  }
+}

@@ -1,0 +1,37 @@
+backend/
+├── config/
+│   ├── database.js
+│   └── cloudinary.js
+├── controllers/
+│   ├── authController.js
+│   ├── studentController.js
+│   ├── paymentController.js
+│   ├── attendanceController.js
+│   ├── classController.js
+│   ├── messageController.js
+│   └── reportController.js
+├── middleware/
+│   ├── auth.js
+│   ├── upload.js
+│   └── validation.js
+├── models/
+│   ├── User.js
+│   ├── Student.js
+│   ├── Class.js
+│   ├── Payment.js
+│   ├── Attendance.js
+│   ├── Message.js
+│   └── Report.js
+├── routes/
+│   ├── auth.js
+│   ├── students.js
+│   ├── payments.js
+│   ├── attendance.js
+│   ├── classes.js
+│   ├── messages.js
+│   └── reports.js
+├── utils/
+│   ├── appError.js
+│   ├── catchAsync.js
+│   └── email.js
+└── server.js

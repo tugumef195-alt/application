@@ -1,0 +1,148 @@
+/* frontend/src/components/attendance/AttendanceChart.css */
+.attendance-chart-card {
+  background: var(--card-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+}
+
+.attendance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.attendance-header h3 {
+  color: var(--text-color);
+  margin: 0;
+}
+
+.range-select {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  background: var(--card-color);
+  color: var(--text-color);
+}
+
+.overall-attendance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  border-radius: var(--border-radius-lg);
+  color: white;
+}
+
+.overall-percentage .percentage {
+  font-size: 2.5rem;
+  font-weight: bold;
+  display: block;
+}
+
+.overall-percentage .label {
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.attendance-breakdown {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+.breakdown-item {
+  text-align: center;
+}
+
+.breakdown-item .count {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: block;
+}
+
+.breakdown-item .count.present {
+  color: #10b981;
+}
+
+.breakdown-item .count.absent {
+  color: #fecaca;
+}
+
+.breakdown-item .type {
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.subject-attendance h4 {
+  margin-bottom: var(--spacing-md);
+  color: var(--text-color);
+}
+
+.subject-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.subject-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  background: var(--background-color);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.subject-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.subject-name {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.subject-stats {
+  font-size: 0.875rem;
+  color: var(--text-color);
+  opacity: 0.7;
+}
+
+.attendance-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  width: 200px;
+}
+
+.progress-fill {
+  height: 8px;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  flex: 1;
+}
+
+.percentage-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  min-width: 40px;
+  text-align: right;
+}
+
+.attendance-warning {
+  background: #fef2f2;
+  color: #dc2626;
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-md);
+  border: 1px solid #fecaca;
+  margin-top: var(--spacing-lg);
+  text-align: center;
+  font-weight: 500;
+}

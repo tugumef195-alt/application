@@ -1,0 +1,180 @@
+/* frontend/src/components/attendance/MarkAttendance.css */
+.mark-attendance {
+  background: var(--card-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.attendance-summary {
+  display: flex;
+  gap: var(--spacing-lg);
+  font-weight: 600;
+}
+
+.summary-item.present {
+  color: #10b981;
+}
+
+.summary-item.absent {
+  color: #ef4444;
+}
+
+.summary-item.total {
+  color: var(--primary-color);
+}
+
+.attendance-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+  color: var(--text-color);
+}
+
+.form-group select,
+.form-group input {
+  padding: var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  background: var(--card-color);
+  color: var(--text-color);
+  font-size: 1rem;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.students-list {
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+}
+
+.list-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--background-color);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.student-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--border-color);
+  align-items: center;
+}
+
+.student-row:last-child {
+  border-bottom: none;
+}
+
+.student-name {
+  font-weight: 500;
+}
+
+.reg-number {
+  font-family: monospace;
+  color: var(--text-color);
+  opacity: 0.8;
+}
+
+.status.present {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.status.absent {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.toggle-btn {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.present {
+  background: #10b981;
+  color: white;
+}
+
+.toggle-btn.absent {
+  background: #ef4444;
+  color: white;
+}
+
+.toggle-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.submit-btn {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .list-header,
+  .student-row {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .attendance-summary {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
